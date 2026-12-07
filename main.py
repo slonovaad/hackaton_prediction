@@ -32,13 +32,13 @@ def process_csv(filename: str, result_filename: str):
             if university not in ('МАИ', 'ФУ'):
                 university = 'ДР'
             if profile not in ('ПМИ', 'ФИИТ', 'ИВТ'):
-                university = 'ДР'
+                profile = 'ДР'
             commands_members[command].append({
                 'gender': gender,
                 'university': university,
                 'grade': int(grade),
                 'profile': profile,
-                'is_teamlead': bool(is_teamlead),
+                'is_teamlead': bool(int(is_teamlead)),
                 'place': int(place)
             })
 
